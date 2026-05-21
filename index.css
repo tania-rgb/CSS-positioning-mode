@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.btn{
+    position: fixed;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    color: black;
+} 
+nav{
+    background-color: blueviolet;
+     height: 100px;
+}
+    
+nav ul{
+    display: flex; 
+    gap: 20px;
+}
+nav ul li {
+     list-style: none;
+     font-size: 20px;
+     font-family: sans-serif;
+     
+}
+.inner-container {
+  background-color: brown;
+ position: absolute;
+  height: 200px;
+  width: 200px;
+  display: none;
+  
+}
+.inner-container ul{
+    display: flex;
+    flex-direction: column;
+}
+.inner-container ul li{
+padding: 10px;
+}
+.anchor{
+    position: relative;
+}
+.anchor:hover .inner-container{
+  display: block;
+}
+
+.inners-container{
+    background-color: blue;
+    
+    height: 200px;
+  width: 200px;
+ display: none;
+
+}
+.inners-container ul{
+    display: flex;
+    flex-direction: column;
+}
+
+.inners-container ul li{
+padding: 10px;
+}
+.and{
+    position: relative;
+}
+.and:hover .inners-container{
+    display: block;
+    margin-left: 196px;
+   
+    
+}
+li:hover{
+    background-color: white;
+} 
